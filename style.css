@@ -1,0 +1,2301 @@
+/* STEP 1: GLOBAL WEBSITE STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #050b18;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* SECTION 1: Website Header */
+
+/* Header background and positioning */
+.site-header {
+    width: 100%;
+    background-color: #080f20;
+    border-bottom: 1px solid #172640;
+    position: relative;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Brand name and logo area */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.brand-name {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Navigation links */
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: #aab7cc;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #0bbfff;
+}
+
+/* Header action buttons */
+.header-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Settings and menu buttons */
+.settings-btn,
+.menu-btn {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #263955;
+    border-radius: 10px;
+    background-color: #101d32;
+    color: #ffffff;
+    font-size: 17px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hide mobile menu button on desktop */
+.menu-btn {
+    display: none;
+}
+
+
+
+/* SECTION 2: HERO SECTIOM */
+
+/* CSS STEP 3: COMPLETE HERO SECTION */
+
+/* Main hero section */
+.hero-section {
+    width: 100%;
+    padding: 100px 30px;
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(0, 119, 255, 0.15),
+            transparent 40%
+        ),
+        #050b18;
+}
+
+/* Hero container */
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* Hero text content */
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+/* Hero badge */
+.hero-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-bottom: 25px;
+
+    background-color: rgba(0, 191, 255, 0.1);
+    border: 1px solid rgba(0, 191, 255, 0.3);
+    border-radius: 30px;
+
+    color: #00bfff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Hero heading */
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+/* Hero paragraph */
+.hero-content p {
+    color: #aab7cc;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+/* Hero buttons container */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Open account button */
+.open-account-btn {
+    display: inline-block;
+    padding: 15px 28px;
+
+    background: linear-gradient(135deg, #087cff, #00bfff);
+    border: 1px solid #00bfff;
+    border-radius: 8px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.open-account-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 191, 255, 0.25);
+}
+
+/* Hero login button */
+.hero-login-btn {
+    display: inline-block;
+    padding: 15px 28px;
+
+    background-color: transparent;
+    border: 1px solid #344762;
+    border-radius: 8px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.hero-login-btn:hover {
+    background-color: #101d32;
+    border-color: #00bfff;
+    color: #00bfff;
+}
+
+/* Hero visual area */
+.hero-visual {
+    flex: 1;
+    min-width: 0;
+    min-height: 430px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+/* Main banking card */
+.bank-card {
+    width: 380px;
+    min-height: 235px;
+    padding: 28px;
+
+    background: linear-gradient(135deg, #102d58, #0755a5, #071a36);
+    border: 1px solid rgba(0, 191, 255, 0.4);
+    border-radius: 20px;
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+
+    position: relative;
+    z-index: 2;
+}
+
+/* Bank card top area */
+.bank-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+/* Bank card chip */
+.bank-card-chip {
+    width: 45px;
+    height: 35px;
+    background: linear-gradient(135deg, #d7e1e8, #8297aa);
+    border-radius: 7px;
+}
+
+/* Bank card number */
+.bank-card-number {
+    color: #ffffff;
+    font-size: 19px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+/* Bank card bottom area */
+.bank-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #d5e4f5;
+}
+
+/* Balance notification */
+.balance-card {
+    position: absolute;
+    top: 15px;
+    right: 0;
+
+    width: 190px;
+    padding: 18px;
+
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+    z-index: 3;
+}
+
+/* Balance heading */
+.balance-card-heading {
+    color: #aab7cc;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+/* Balance amount */
+.balance-card h3 {
+    color: #ffffff;
+    font-size: 20px;
+}
+
+/* Balance growth */
+.balance-growth {
+    color: #21d69a;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* Transaction notification */
+.transaction-card {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 18px;
+
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+    z-index: 3;
+}
+
+/* Transaction icon */
+.transaction-icon {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(0, 191, 255, 0.12);
+    border-radius: 50%;
+
+    color: #00bfff;
+    font-size: 17px;
+}
+
+/* Transaction details */
+.transaction-details {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.transaction-details span {
+    color: #aab7cc;
+    font-size: 11px;
+}
+
+.transaction-details strong {
+    color: #ffffff;
+    font-size: 13px;
+}
+
+
+/* SECTION 3: TRUST AND SECURITY */
+
+/* CSS STEP 4: COMPLETE TRUST AND SECURITY SECTION */
+
+/* Main trust section */
+.trust-section {
+    width: 100%;
+    padding: 35px 30px;
+    background-color: #080f20;
+    border-top: 1px solid #172640;
+    border-bottom: 1px solid #172640;
+}
+
+/* Trust container */
+.trust-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Individual trust item */
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px;
+    background-color: #0d192c;
+    border: 1px solid #1b2c45;
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+/* Trust item hover */
+.trust-item:hover {
+    background-color: #12243d;
+    border-color: #087cff;
+    transform: translateY(-4px);
+}
+
+/* Trust icons */
+.trust-item i {
+    color: #00bfff;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+/* Trust text */
+.trust-text {
+    color: #dce7f5;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+
+/* SECTION 4: BANKING STATISTICS */
+
+/* CSS STEP 5: COMPLETE BANKING STATISTICS SECTION */
+
+/* Main statistics section */
+.statistics-section {
+    width: 100%;
+    padding: 100px 30px;
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(0, 119, 255, 0.10),
+            transparent 50%
+        ),
+        #050b18;
+}
+
+/* Statistics container */
+.statistics-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Statistics heading area */
+.statistics-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+/* Statistics section label */
+.statistics-heading span {
+    display: inline-block;
+    color: #00bfff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+/* Statistics main heading */
+.statistics-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+/* Statistics cards layout */
+.statistics-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* Individual statistics card */
+.statistics-item {
+    padding: 35px 20px;
+    text-align: center;
+
+    background-color: #0d192c;
+    border: 1px solid #1b2c45;
+    border-radius: 15px;
+
+    transition: all 0.3s ease;
+}
+
+/* Statistics card hover */
+.statistics-item:hover {
+    transform: translateY(-6px);
+    background-color: #12243d;
+    border-color: #087cff;
+    box-shadow: 0 15px 35px rgba(0, 119, 255, 0.12);
+}
+
+/* Statistics numbers */
+.statistics-item h3 {
+    color: #00bfff;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+/* Statistics descriptions */
+.statistics-item p {
+    color: #aab7cc;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* SECTION 5: BANKING RATES */
+
+/* CSS STEP 6: COMPLETE BANKING RATES SECTION */
+
+/* Main rates section */
+.rates-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #080f20;
+}
+
+/* Rates container */
+.rates-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Rates heading */
+.rates-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.rates-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.rates-heading p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Rates cards layout */
+.rates-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* Individual rate card */
+.rate-card {
+    padding: 30px 24px;
+    background: linear-gradient(145deg, #101d32, #0b1527);
+    border: 1px solid #263955;
+    border-radius: 16px;
+
+    transition: all 0.3s ease;
+}
+
+/* Rate card hover */
+.rate-card:hover {
+    transform: translateY(-7px);
+    border-color: #087cff;
+    box-shadow: 0 15px 35px rgba(0, 119, 255, 0.13);
+}
+
+/* Rate card headings */
+.rate-card h3 {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+/* Rate card descriptions */
+.rate-card p {
+    color: #aab7cc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Icons inside rate cards */
+.rate-card i {
+    color: #00bfff;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+/* Rates information note */
+.rates-note {
+    margin-top: 30px;
+    padding: 18px 22px;
+
+    background-color: rgba(0, 191, 255, 0.07);
+    border: 1px solid rgba(0, 191, 255, 0.2);
+    border-radius: 10px;
+
+    color: #aab7cc;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* SECTION 6: OUR BANKING SERVICES */
+
+/* CSS STEP 7: COMPLETE BANKING SERVICES SECTION */
+
+/* Main services section */
+.services-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #050b18;
+}
+
+/* Services container */
+.services-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Services heading */
+.services-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.services-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.services-heading p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Services cards layout */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* Individual service card */
+.service-card {
+    padding: 32px 28px;
+    background: linear-gradient(145deg, #101d32, #0b1527);
+    border: 1px solid #263955;
+    border-radius: 16px;
+
+    transition: all 0.3s ease;
+}
+
+/* Service card hover */
+.service-card:hover {
+    transform: translateY(-7px);
+    background-color: #12243d;
+    border-color: #087cff;
+    box-shadow: 0 15px 35px rgba(0, 119, 255, 0.13);
+}
+
+/* Service icons */
+.service-card i {
+    color: #00bfff;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+/* Service card headings */
+.service-card h3 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 13px;
+}
+
+/* Service card descriptions */
+.service-card p {
+    color: #aab7cc;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* Service card links */
+.service-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #00bfff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+/* Service link hover */
+.service-card a:hover {
+    color: #ffffff;
+    gap: 14px;
+}
+
+
+/* SECTION 7: ABOUT NATURE WORLD BANK */
+
+/* CSS STEP 8: COMPLETE ABOUT NATURE BANK SECTION */
+
+/* Main about section */
+.about-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #080f20;
+}
+
+/* About container */
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+/* About heading */
+.about-heading {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.about-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+/* About image container */
+.about-image {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid #263955;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* About image hover */
+.about-image:hover img {
+    transform: scale(1.05);
+}
+
+/* About text content */
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.about-content p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Mission and vision cards */
+.about-mission,
+.about-vision {
+    padding: 22px;
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.about-mission:hover,
+.about-vision:hover {
+    border-color: #087cff;
+    transform: translateY(-4px);
+}
+
+/* Mission and vision headings */
+.about-mission h3,
+.about-vision h3 {
+    color: #00bfff;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+/* Mission and vision paragraphs */
+.about-mission p,
+.about-vision p {
+    color: #aab7cc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* SECTION 8: WHY CHOOSE US */
+
+/* CSS STEP 9: COMPLETE WHY CHOOSE NATURE BANK SECTION */
+
+/* Main section */
+.why-choose-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #050b18;
+}
+
+/* Section container */
+.why-choose-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Section heading */
+.why-choose-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.why-choose-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.why-choose-heading p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Benefit cards layout */
+.why-choose-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+/* Individual benefit card */
+.benefit-card {
+    padding: 30px 24px;
+    background: linear-gradient(145deg, #101d32, #0b1527);
+    border: 1px solid #263955;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+/* Benefit card hover */
+.benefit-card:hover {
+    transform: translateY(-7px);
+    border-color: #087cff;
+    box-shadow: 0 15px 35px rgba(0, 119, 255, 0.13);
+}
+
+/* Benefit icons */
+.benefit-card i {
+    color: #00bfff;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+/* Benefit headings */
+.benefit-card h3 {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Benefit descriptions */
+.benefit-card p {
+    color: #aab7cc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==================================================
+   CSS STEP 10: SECTION 9 - WEALTH MANAGEMENT
+================================================== */
+
+/* Main wealth section */
+.wealth-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #080f20;
+}
+
+/* Wealth container */
+.wealth-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+/* Wealth heading */
+.wealth-heading {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.wealth-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.wealth-heading p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Wealth image */
+.wealth-image {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid #263955;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+.wealth-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.wealth-image:hover img {
+    transform: scale(1.05);
+}
+
+/* Wealth cards */
+.wealth-card {
+    padding: 24px;
+    margin-bottom: 18px;
+
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 13px;
+
+    transition: all 0.3s ease;
+}
+
+.wealth-card:hover {
+    transform: translateY(-5px);
+    border-color: #087cff;
+    background-color: #12243d;
+}
+
+.wealth-card h3 {
+    color: #ffffff;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.wealth-card p {
+    color: #aab7cc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.wealth-card i {
+    color: #00bfff;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+
+/* ==================================================
+   CSS STEP 11: SECTION 10 - CUSTOMER TESTIMONIALS
+================================================== */
+
+/* Main testimonials section */
+.testimonials-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #050b18;
+}
+
+/* Testimonials container */
+.testimonials-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Testimonials heading */
+.testimonials-heading {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.testimonials-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.testimonials-heading p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Individual testimonial card */
+.testimonial-card {
+    padding: 30px;
+
+    background: linear-gradient(145deg, #101d32, #0b1527);
+    border: 1px solid #263955;
+    border-radius: 16px;
+
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-7px);
+    border-color: #087cff;
+    box-shadow: 0 15px 35px rgba(0, 119, 255, 0.12);
+}
+
+/* Testimonial text */
+.testimonial-card p {
+    color: #c0ccdd;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* Customer profile */
+.customer-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Customer profile image */
+.customer-profile img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #00bfff;
+}
+
+/* Customer details */
+.customer-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.customer-details h3 {
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.customer-details p {
+    color: #aab7cc;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Testimonial ratings */
+.testimonial-rating {
+    color: #ffc857;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+
+/* ==================================================
+   CSS STEP 12: SECTION 11 - CONTACT US
+================================================== */
+
+/* Main contact section */
+.contact-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #080f20;
+}
+
+/* Contact container */
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Contact heading */
+.contact-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.contact-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.contact-heading p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Contact content layout */
+.contact-content {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+/* Contact information */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Individual contact item */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 22px;
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 13px;
+
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    border-color: #087cff;
+    transform: translateY(-4px);
+}
+
+/* Contact item icons */
+.contact-item i {
+    color: #00bfff;
+    font-size: 24px;
+}
+
+/* Contact details */
+.contact-details h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.contact-details p {
+    color: #aab7cc;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Contact form container */
+.contact-form-container {
+    padding: 35px;
+
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 16px;
+}
+
+.contact-form-container h3 {
+    color: #ffffff;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* Contact form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Form groups */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #dce7f5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+
+    background-color: #080f20;
+    border: 1px solid #263955;
+    border-radius: 8px;
+
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #00bfff;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #71819a;
+}
+
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Contact submit button */
+.contact-submit-btn {
+    padding: 15px 25px;
+
+    background: linear-gradient(135deg, #087cff, #00bfff);
+    border: none;
+    border-radius: 8px;
+
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 191, 255, 0.2);
+}
+
+
+/* ==================================================
+   CSS STEP 13: SECTION 12 - FREQUENTLY ASKED QUESTIONS
+================================================== */
+
+/* Main FAQ section */
+.faq-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #050b18;
+}
+
+/* FAQ container */
+.faq-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* FAQ heading */
+.faq-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.faq-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.faq-heading p {
+    color: #aab7cc;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* FAQ list */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Individual FAQ item */
+.faq-item {
+    padding: 23px 25px;
+
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: #087cff;
+    background-color: #12243d;
+}
+
+/* FAQ questions */
+.faq-item h3 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+/* FAQ answers */
+.faq-item p {
+    color: #aab7cc;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+
+/* ==================================================
+   CSS STEP 14: SECTION 13 - CALL TO ACTION
+================================================== */
+
+/* Main CTA section */
+.cta-section {
+    width: 100%;
+    padding: 100px 30px;
+    background-color: #080f20;
+}
+
+/* CTA container */
+.cta-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 45px;
+
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(0, 191, 255, 0.2),
+            transparent 40%
+        ),
+        linear-gradient(135deg, #102d58, #071a36);
+
+    border: 1px solid rgba(0, 191, 255, 0.3);
+    border-radius: 22px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* CTA content */
+.cta-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.cta-content h2 {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.cta-content p {
+    color: #c0d1e7;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* CTA buttons container */
+.cta-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Primary CTA button */
+.cta-primary-btn {
+    display: inline-block;
+    padding: 15px 28px;
+
+    background: linear-gradient(135deg, #087cff, #00bfff);
+    border: 1px solid #00bfff;
+    border-radius: 8px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.cta-primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 191, 255, 0.25);
+}
+
+/* Secondary CTA button */
+.cta-secondary-btn {
+    display: inline-block;
+    padding: 15px 28px;
+
+    background-color: transparent;
+    border: 1px solid #8ba7c8;
+    border-radius: 8px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.cta-secondary-btn:hover {
+    background-color: #ffffff;
+    color: #071a36;
+}
+
+/* CTA decoration */
+.cta-decoration {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    right: -100px;
+    bottom: -170px;
+
+    border: 1px solid rgba(0, 191, 255, 0.2);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 35px rgba(0, 191, 255, 0.04),
+        0 0 0 70px rgba(0, 191, 255, 0.03);
+}
+
+
+/* ==================================================
+   CSS STEP 15: SECTION 14 - FOOTER
+================================================== */
+
+/* Main footer */
+.site-footer {
+    width: 100%;
+    padding: 75px 30px 25px;
+    background-color: #030812;
+    border-top: 1px solid #172640;
+}
+
+/* Footer container */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 40px;
+}
+
+/* Footer brand */
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-brand h3 {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.footer-brand p {
+    color: #aab7cc;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Footer social icons */
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #101d32;
+    border: 1px solid #263955;
+    border-radius: 50%;
+
+    color: #00bfff;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background-color: #087cff;
+    border-color: #087cff;
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* Footer link groups */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #aab7cc;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #00bfff;
+}
+
+/* Footer contact */
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-contact h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.footer-contact p,
+.footer-contact a {
+    color: #aab7cc;
+    font-size: 13px;
+    line-height: 1.8;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    color: #00bfff;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 55px auto 0;
+    padding-top: 22px;
+
+    border-top: 1px solid #172640;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: #71819a;
+    font-size: 12px;
+}
+
+/* Footer legal links */
+.footer-legal {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-legal a {
+    color: #71819a;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-legal a:hover {
+    color: #00bfff;
+}
+
+
+
+
+
+
+
+/* =====================================================
+   RESPONSIVE DESIGN PHASE
+   NATURE WORLD - NATURE BANK
+   ===================================================== */
+
+
+/* =====================================================
+   CSS STEP 16: RESPONSIVE HEADER
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        padding: 16px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .brand-name {
+        font-size: 21px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .settings-btn,
+    .menu-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header-container {
+        padding: 14px 15px;
+        gap: 12px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    .main-nav {
+        gap: 12px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .settings-btn,
+    .menu-btn {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 17: RESPONSIVE HERO SECTION
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .hero-content {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        padding: 60px 15px;
+    }
+
+    .hero-container {
+        gap: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .open-account-btn,
+    .hero-login-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-visual {
+        max-width: 100%;
+    }
+
+    .bank-card {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .balance-card,
+    .transaction-card {
+        max-width: 90%;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 18: RESPONSIVE TRUST AND SECURITY
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .trust-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .trust-item {
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .trust-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 12px;
+    }
+
+    .trust-item {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .trust-text {
+        font-size: 12px;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 19: RESPONSIVE BANKING STATISTICS
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .statistics-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .statistics-heading {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .statistics-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+
+    .statistics-heading {
+        grid-column: 1 / -1;
+    }
+
+    .statistics-heading h2 {
+        font-size: 27px;
+    }
+
+    .statistics-item h3 {
+        font-size: 25px;
+    }
+
+    .statistics-item p {
+        font-size: 12px;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 20: RESPONSIVE BANKING RATES
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .rates-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .rates-heading,
+    .rates-note {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .rates-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .rates-heading,
+    .rates-note {
+        grid-column: 1 / -1;
+    }
+
+    .rates-heading h2 {
+        font-size: 27px;
+    }
+
+    .rate-card {
+        width: 100%;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 21: RESPONSIVE BANKING SERVICES
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .services-heading {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .services-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .services-heading {
+        grid-column: 1 / -1;
+    }
+
+    .services-heading h2 {
+        font-size: 27px;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 22: RESPONSIVE ABOUT SECTION
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-heading {
+        grid-column: 1 / -1;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .about-heading h2 {
+        font-size: 27px;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 23: RESPONSIVE WHY CHOOSE US
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .why-choose-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .why-choose-heading {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .why-choose-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .why-choose-heading {
+        grid-column: 1 / -1;
+    }
+
+    .why-choose-heading h2 {
+        font-size: 27px;
+    }
+
+    .benefit-card {
+        width: 100%;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 24: RESPONSIVE WEALTH MANAGEMENT
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .wealth-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .wealth-heading {
+        grid-column: 1 / -1;
+    }
+
+    .wealth-image {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .wealth-heading h2 {
+        font-size: 27px;
+    }
+
+    .wealth-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .wealth-card {
+        width: 100%;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 25: RESPONSIVE TESTIMONIALS
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .testimonials-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .testimonials-heading {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .testimonials-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .testimonials-heading {
+        grid-column: 1 / -1;
+    }
+
+    .testimonials-heading h2 {
+        font-size: 27px;
+    }
+
+    .testimonial-card {
+        width: 100%;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 26: RESPONSIVE CONTACT SECTION
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .contact-heading {
+        text-align: center;
+    }
+
+    .contact-info,
+    .contact-form-container {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .contact-heading h2 {
+        font-size: 27px;
+    }
+
+    .contact-item {
+        gap: 12px;
+    }
+
+    .contact-form-container {
+        padding: 20px 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .contact-submit-btn {
+        width: 100%;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 27: RESPONSIVE FAQ SECTION
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    .faq-heading h2 {
+        font-size: 27px;
+    }
+
+    .faq-item {
+        padding: 18px 15px;
+    }
+
+    .faq-item h3 {
+        font-size: 15px;
+    }
+
+    .faq-item p {
+        font-size: 13px;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 28: RESPONSIVE CALL TO ACTION
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .cta-container {
+        padding: 40px 25px;
+    }
+
+    .cta-content {
+        text-align: center;
+    }
+
+    .cta-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .cta-container {
+        padding: 35px 18px;
+    }
+
+    .cta-content h2 {
+        font-size: 27px;
+    }
+
+    .cta-content p {
+        font-size: 14px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cta-primary-btn,
+    .cta-secondary-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .cta-decoration {
+        display: none;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 29: RESPONSIVE FOOTER
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-contact {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footer-legal {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+
+/* =====================================================
+   CSS STEP 30: PREVENT HORIZONTAL OVERFLOW
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    html,
+    body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
