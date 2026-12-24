@@ -72,7 +72,7 @@ body {
 }
 
 /* Header action buttons */
-.header-action {
+.header-actions {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -1746,7 +1746,7 @@ body {
 @media (max-width: 900px) {
 
     .hero-container {
-        grid-template-columns: 1fr;
+        flex-direction: column;
         text-align: center;
         gap: 50px;
     }
@@ -1811,6 +1811,20 @@ body {
     .transaction-card {
         max-width: 90%;
     }
+}
+
+/* Stack Hero Buttons Vertically */
+.hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+}
+
+/* Make Both Hero Buttons Full Width */
+.open-account-btn,
+.hero-login-btn {
+    width: 100%;
+    text-align: center;
 }
 
 
